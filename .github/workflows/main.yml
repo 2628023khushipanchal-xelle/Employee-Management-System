@@ -1,0 +1,16 @@
+name: Employee Management workdlow
+
+on: 
+  push: 
+    branches: [main]
+
+jobs: 
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout code 
+        uses: action/checkout@v4
+
+      - name: run project
+        run: echo "Employee Management System"
