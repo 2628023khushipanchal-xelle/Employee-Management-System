@@ -1,16 +1,17 @@
-name: Employee Management workdlow
 
-on: 
-  push: 
+name: Employee Management Workflow
+
+on:
+  push:
     branches: [main]
 
-jobs: 
+jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: checkout code 
-        uses: action/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: run project
+      - name: Display project message
         run: echo "Employee Management System"
