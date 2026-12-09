@@ -1,4 +1,4 @@
-// Main Branch Version
+// Final Employee Management System
 const employeeForm = document.getElementById("employeeForm");
 const employeeList = document.getElementById("employeeList");
 const searchInput = document.getElementById("searchInput");
@@ -188,3 +188,4 @@ searchInput.addEventListener("input", function() {
 
 // Initial display
 displayEmployees();
+// Employee Feature Branch
