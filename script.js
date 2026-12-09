@@ -188,3 +188,4 @@ searchInput.addEventListener("input", function() {
 
 // Initial display
 displayEmployees();
+// Employee Feature Branch
